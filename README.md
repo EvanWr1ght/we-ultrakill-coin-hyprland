@@ -9,7 +9,7 @@
 
 Интерактивные веб-обои для **Wallpaper Engine** в стилистике тайлингового оконного менеджера **Hyprland** (Arch Linux) и эстетике **ULTRAKILL** с рабочей мини-игрой на парирование монетки Marksman.
 
-> **Первоисточник:** Проект создан на базе репозитория **[EvanWr1ght/we-archhyprland](https://github.com)** | Связь: **[magistraaaaal.t.me](https://t.me)**.
+> **Первоисточник:** Проект создан на базе репозитория **[EvanWr1ght/we-archhyprland](https://github.com/EvanWr1ght/we-archhyprland)** | Связь: **[magistraaaaal.t.me](https://magistraaaaal.t.me)**.
 
 ### ✨ Фичи
 * **Интерактивное парирование (`+PARRY` / `+RICOSHOT`)** — кликни ЛКМ (или нажми `Пробел`), чтобы подбросить 3D-монетку, и кликни повторно в момент золотой вспышки в верхней точке траектории, чтобы набить комбо!
@@ -29,7 +29,7 @@
 
 Interactive web wallpaper for **Wallpaper Engine** styled after the **Hyprland** tiling window manager (Arch Linux) and **ULTRAKILL**, featuring a playable 3D ASCII Marksman Coin parry mechanic.
 
-> **Origin / Credits:** Built upon **[EvanWr1ght/we-archhyprland](https://github.com)** | Contact: **[magistraaaaal.t.me](https://t.me)**.
+> **Origin / Credits:** Built upon **[EvanWr1ght/we-archhyprland](https://github.com/EvanWr1ght/we-archhyprland)** | Contact: **[magistraaaaal.t.me](https://magistraaaaal.t.me)**.
 
 ### ✨ Features
 * **Interactive Marksman Coin Parry (`+PARRY` / `+RICOSHOT`)** — click (or press `Space`) to toss the 3D coin and click again on the golden flash peak to chain combos!
