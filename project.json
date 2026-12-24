@@ -1,0 +1,101 @@
+{
+  "title": "ULTRAKILL Marksman Coin // Arch & Hyprland Interactive Desktop",
+  "description": "Интерактивные обои в стиле Arch Linux / Hyprland и ULTRAKILL с 3D ASCII-монеткой Marksman, мини-игрой на парирование (+PARRY / +RICOSHOT), fastfetch и живым эквалайзером.",
+  "file": "index.html",
+  "type": "web",
+  "preview": "bg.jpg",
+  "tags": ["Game", "Sci-Fi", "Technology"],
+  "general": {
+    "supportsaudioprocessing": true,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "Accent Color (Золотой акцент)",
+        "type": "color",
+        "value": "0.98 0.80 0.08"
+      },
+      "startworkspace": {
+        "order": 1,
+        "text": "Active Workspace (Рабочий стол)",
+        "type": "combo",
+        "value": "1",
+        "options": [
+          { "label": "1 // Marksman Coin Parry", "value": "1" },
+          { "label": "2 // Fastfetch & Cava", "value": "2" }
+        ]
+      },
+      "customwallpaper": {
+        "order": 2,
+        "text": "Wallpaper (Фоновая картинка)",
+        "type": "file",
+        "value": ""
+      },
+      "rotationspeed": {
+        "order": 3,
+        "text": "Coin Speed (Скорость вращения и полета)",
+        "type": "slider",
+        "min": 0.4,
+        "max": 2.5,
+        "value": 1.0,
+        "editable": true
+      },
+      "audiogain": {
+        "order": 4,
+        "text": "Audio Sensitivity (Чувствительность эквалайзера)",
+        "type": "slider",
+        "min": 0.5,
+        "max": 4.0,
+        "value": 1.8,
+        "editable": true
+      },
+      "ws1calm": {
+        "order": 5,
+        "text": "WS1 // Подсказка в покое",
+        "type": "textinput",
+        "value": "CLICK TO TOSS COIN // HIT ON GOLD FLASH"
+      },
+      "ws1rage": {
+        "order": 6,
+        "text": "WS1 // Надпись при +PARRY",
+        "type": "textinput",
+        "value": "+FISTFUL OF DOLLAR // +PARRY!"
+      },
+      "fetchhost": {
+        "order": 7,
+        "text": "WS2 // Host@Nick",
+        "type": "textinput",
+        "value": "V1@EvanWr1ght"
+      },
+      "fetchos": {
+        "order": 8,
+        "text": "WS2 // OS",
+        "type": "textinput",
+        "value": "Arch Linux x86_64"
+      },
+      "fetchwm": {
+        "order": 9,
+        "text": "WS2 // WM",
+        "type": "textinput",
+        "value": "Hyprland (Wayland)"
+      },
+      "fetchstack": {
+        "order": 10,
+        "text": "WS2 // Stack",
+        "type": "textinput",
+        "value": "Python, JS, CSS, HTML, C++, Node.js"
+      },
+      "socialgh": {
+        "order": 11,
+        "text": "WS2 // GitHub",
+        "type": "textinput",
+        "value": "https://github.com"
+      },
+      "socialtg": {
+        "order": 12,
+        "text": "WS2 // Telegram",
+        "type": "textinput",
+        "value": "magistraaaaal.t.me"
+      }
+    }
+  }
+}
